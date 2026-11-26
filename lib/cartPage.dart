@@ -1,7 +1,7 @@
 
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'package:p7_provider/cart_model.dart';
+import 'package:tugas7/cart_model.dart';
 
 class Cartpage extends StatelessWidget {
   const Cartpage({super.key});

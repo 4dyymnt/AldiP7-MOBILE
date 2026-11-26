@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'package:p7_provider/cart_model.dart';
-import 'package:p7_provider/productPage.dart';
+import 'package:tugas7/cart_model.dart';
+import 'package:tugas7/productPage.dart';
 
 void main() {
   runApp(
